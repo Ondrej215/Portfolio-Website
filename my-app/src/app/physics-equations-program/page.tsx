@@ -2,7 +2,6 @@ import {Heading} from '../../../components/heading';
 import {Subheading} from '../../../components/subheading';
 import styles from "./page.module.css";
 import Link from "next/link";
-import Image from "next/image";
 
 export default function PhysicsEquationsProgram() {
     return(
