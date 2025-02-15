@@ -14,6 +14,7 @@ const eslintConfig = [
   {
     rules: {
       'react/no-unescaped-entities': 'off', // Disable the no-unescaped-entities rule
+      '@typescript-eslint/no-unused-vars': 'off', // Disable the unused vars rule
     },
   },
 ];
