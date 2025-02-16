@@ -21,7 +21,7 @@ export default function MyFootballProfile() {
                 </ul>
                 <div className={styles.imagesContainer}>
                     <Image src="/assets/MFPimage2.png" alt="Match Screen Image" width={243} height={450} className={styles.image}></Image>
-                    <Image src="/assets/MFPimage3.png" alt="User Login Page" width={800} height={450} className={styles.image}></Image>
+                    <Image src="/assets/MFPimage3.png" alt="User Login Page" width={700} height={450} className={styles.image}></Image>
                 </div>
             <br></br>
             <Subheading text="Technologies Used"/>

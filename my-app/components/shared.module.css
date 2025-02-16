@@ -1,6 +1,6 @@
 .heading{
     font-size: 7vmin;
-    margin-left: 60px;
+    margin-left: 3.5vw;
     margin-top: 30px;
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
     display: block;
@@ -8,7 +8,7 @@
 
 .subheading{
   font-size: 4vmin;
-  margin-left: 60px;
+  margin-left: 4vw;
   margin-top: 30px;
   font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
   opacity: 0.85;
@@ -25,7 +25,7 @@
   max-width: 300px;
   min-height: 500px;
   transition: transform 0.2s ease-in-out;
-  margin-left: 30px;
+  margin-left: 2.5vw;
   margin-top: 15px;
   position: relative;
 }

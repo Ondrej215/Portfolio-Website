@@ -13,7 +13,7 @@
 
 .paragraph {
     font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
-    margin-left: 60px;
+    margin-left: 5vw;
     margin-top: 30px;
     opacity: 0.85;
     display: block;
@@ -30,20 +30,21 @@
 
 .list {
     font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
-    margin-left: 100px;
+    margin-left: 6.5vw;
     margin-top: 10px;
     opacity: 0.85;
     display: block;
 }
 
 .image {
-    margin-left: 75px;
+    margin-left: 3vw;
     margin-top: 15px;
     border-radius: 12px
 }
 
 .imagesContainer {
     display: flex;
-    gap: 20px; /* Adjust spacing between images */
+    flex-wrap: wrap; /* Allow images to wrap onto the next row */
+    gap: 1vw; /* Adjust spacing between images */
     align-items: center; /* Align images vertically */
 }
