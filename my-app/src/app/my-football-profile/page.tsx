@@ -34,7 +34,7 @@ export default function MyFootballProfile() {
             <br></br>
             <Subheading text="Features"/>
                 <p className={styles.paragraph}>One of the first steps was designing the online database, with a focus on maximizing both efficiency and security using Supabase to host it. To achieve this, I implemented a 3NF relational database structure, which reduced redundant data, improved query performance, and ensured scalability. The final design is shown below.</p>
-                <Image src="/assets/DB plan.png" alt="Database Plan" width={900} height={600} className={styles.image}></Image>
+                <Image src="/assets/DBplan.png" alt="Database Plan" width={900} height={600} className={styles.image}></Image>
                 <p className={styles.paragraph}>After integrating the API and displaying matches, I noticed a significant increase in load times, ranging from 2 to 10 seconds depending on the user's internet speed. This was caused by downloading and converting club logos that weren’t already cached locally. To optimize performance, I implemented multithreading, allowing the app to load key match details first while fetching club logos in the background. This reduced startup times to around one second, greatly improving the user experience.</p>
                 <p className={styles.paragraph}>The system for logging stadium visits uses a userStadiumVisits table, where users can record stadium details and visit dates through the app. Once logged in, they can access their visit history at any time.</p>
                 <Image src="/assets/MFPimage4.png" alt="User Stadium Visits Page" width={243} height={450} className={styles.image}></Image>
