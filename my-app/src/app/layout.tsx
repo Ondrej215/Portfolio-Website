@@ -15,6 +15,7 @@ export default function RootLayout({children,}: Readonly<{children: React.ReactN
     <html lang="en">
       <body className="text-white flex flex-col min-h-screen">
         <main className="flex-grow">{children}</main> {}
+        <br></br>
         <footer
   className="flex justify-between items-center py-4 text-sm mt-auto"
   style={{ backgroundColor: "#1A1C1D" }}
