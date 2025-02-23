@@ -11,10 +11,11 @@ export default function StrategyFC() {
             <Heading text="Strategy FC"></Heading>
             <hr/>
             <Subheading text="Overview"/>
-                <p className={styles.paragraph}>Strategy FC is an immersive football management simulation that was made with the goal of being one of the most comprehensive football management games. The game features a custom club creation system and 5 full leagues with a structured hierarchy. Mechanics such as the player morale system, player contracts and the match engine are simulated with mathematical models that factor in several weighted attributes, made to ensure a strategic and evolving experience. The user can interact with these systems by managing club operations through the menus, such as finances, training and tactic management, which all have their effect on different areas of the club and the matches.</p>
+                <p className={styles.paragraph}>Strategy FC is an immersive football management simulation that was made with the goal of being one of the most comprehensive football management games. The game features a custom club creation system and 5 full leagues with a structured hierarchy.</p>
+                <p className={styles.paragraph}>Mechanics such as the player morale system, player contracts and the match engine are simulated with mathematical models that factor in several weighted attributes, made to ensure a strategic and evolving experience. The user can interact with these systems by managing club operations through the menus, such as finances, training and tactic management, which all have their effect on different areas of the club and the matches.</p>
                 <div className={styles.imagesContainer}>
-                    <Image src="/assets/SFCimage2.png" alt="Match Screen Image" width={550} height={450} className={styles.image}></Image>
-                    <Image src="/assets/SFCimage3.png" alt="Match Screen Image" width={550} height={450} className={styles.image}></Image>
+                    <Image src="/assets/SFCimage2.png" alt="Matches Page Image" width={550} height={450} className={styles.image}></Image>
+                    <Image src="/assets/SFCimage3.png" alt="Finances Page Image" width={550} height={450} className={styles.image}></Image>
                 </div>
             <br></br>
             <Subheading text="Technologies Used"/>
@@ -23,7 +24,8 @@ export default function StrategyFC() {
                 <p className={styles.paragraph}>Additional modules such as multithreading were used to optimise performance. The multithreading module allows tasks to run concurrently by including more threads ontop of the default main thread, allowing more complicated tasks to be performed quicker. This was especially useful for simulating days in the career as there were multiple background processes such as player development, training sessions and scouting that were concurrently happening in the background. Multithreading ensured a better user experience by increasing the speed of simulating.</p>
             <br></br>
             <Subheading text="Goals and Purpose"/>
-                <p className={styles.paragraph}>Placeholder</p>
+                <p className={styles.paragraph}>This project's focus was on realistic football management, allowing the user to oversee various aspects of a club while incorporating their own management style. A key goal was to provide the satisfaction of achieving promotions, winning leagues and cup trophies, and growing a club, something I believe has been executed well.</p>
+                <p className={styles.paragraph}>This project was also a significant step in learning to manage larger codebases. It improved my grasp of modularisation, commenting, variable naming, and scoping, leading to more maintainable and efficient code that has shaped my future projects.</p>
 
             <br></br>
             <Subheading text="Features"/>
