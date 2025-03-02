@@ -29,15 +29,20 @@ export default function StrategyFC() {
 
             <br></br>
             <Subheading text="Features"/>
-                <p className={styles.paragraph}>Placeholder</p>
-
+                <p className={styles.paragraph}>The app uses object oriented programming to create player objects for each of the players in your club aswell as players you scout and sign. Each player has a name randomly assigned that is based on their region, this means there will be a variety in names between players while ensuring consistency between the first and last names. Each player is also randomly assigned an overall rating which has a range decided by your teams rating when you start your career, and then the level of players you are able to scout later in the career. Many other attributes such as age, form, happiness and their preferred position are also part of the class.</p>
+                <Image src="/assets/SFCimage.png" alt="Squad Page Image" width={550} height={450} className={styles.image}></Image>
+                <p className={styles.paragraph}>Player overall ratings grow throughout the career based on factors such as form, age, and existing ability, with higher-rated players developing more slowly. The player class includes functions that dynamically recalculate a player's market value to reflect changes in their rating and age, ensuring a realistic and evolving transfer market. As players improve, they expect more game time to maintain their happiness and demand higher wages, requiring careful squad management and contract negotiations. This system ensures that squads remain dynamic, challenging users to balance player development, team morale, and financial constraints.</p>
+                
+                <p className={styles.paragraph}>The match engine simulates football games by combining calculated team attributes aswell as the tactics of both teams, with elements of randomness to determine match outcomes. It processes the game minute by minute, including statistics such as possession and shots, factoring in team quality, player performance, and tactical setups to decide when goals or key events occur. This results in a dynamic simulation where the final score reflects both the strengths of the teams and the unpredictable nature of football, all while running concurrently with other game elements for a cohesive experience while giving the user control through tactical changes throughout the match aswell as substitutions for players.</p>
+                <Image src="/assets/SFCimage4.png" alt="Squad Page Image" width={550} height={450} className={styles.image}></Image>
             <br></br>
             <Subheading text="Github Repository"/>
             <Link  className={styles.link} href="https://github.com/Ondrej215/Strategy-F.C." target="_blank" rel="noopener noreferrer">Link Here</Link>
         
             <br></br>
             <Subheading text="Conclusion"/>
-                <p className={styles.paragraph}>Placeholder</p>
+                <p className={styles.paragraph}>Strategy F.C. has overall met its goal of providing a comprehensive and immersive football management experience. Systems such as player dynamics, training, club finances and tactics challenge the user, reflecting the decision-making and strategy of managing a real club. The match engine evolves throughout the game, adapting to the user, and makes each opponent a different challenge, forcing the user to stay alert tactically and be ready to experiment. Optimisation techniques such as multithreading ensure the app runs smoothly despite the many background processes, and combined with the intuitive menu, helps prioritise the user experience</p>
+                <p className={styles.paragraph}>This project has not only enhanced my coding skills, particularly in modularisation, code readability and optimisation, but it has also deepened my understanding of game development. With its solid gameplay mechanics and attention to detail, Strategy F.C. provides a rewarding management experience that allows players to feel the highs and lows of running a football club.</p>
 
             <br></br>
         </div>
