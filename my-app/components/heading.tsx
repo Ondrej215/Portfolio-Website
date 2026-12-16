@@ -1,15 +1,14 @@
-import React from "react";
+import React, { ReactNode } from "react";
 import styles from './shared.module.css';
 
 type HeadingProps = {
-  text: string;  // Text to be displayed as the heading
+  children: ReactNode;
 };
 
-export function Heading({ text}: HeadingProps) {
-
+export function Heading({ children }: HeadingProps) {
   return (
     <h1 className={styles.heading}>
-      {text}
+      {children}
     </h1>
   );
 }
