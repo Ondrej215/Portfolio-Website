@@ -6,7 +6,7 @@ import githubLogo from "@/assets/github-mark-white.png"
 import linkedinLogo from "@/assets/In-White-26-╬ô├ñ├│@2x.png"
 
 export const metadata: Metadata = {
-  title: "Ondrej Portfolio",
+  title: "Ondrej's Portfolio",
   description: "Programming projects portfolio by Ondrej",
 };
 
@@ -26,7 +26,7 @@ export default function RootLayout({children,}: Readonly<{children: React.ReactN
     </span>
   </div>
   <div className="flex space-x-4 pr-4">
-    <Link href="https://www.linkedin.com/in/ondrej-vamos-aba568336/" target="_blank">
+    <Link href="https://www.linkedin.com/in/ondrej-vamos/" target="_blank">
       <Image src={linkedinLogo} alt="LinkedIn" width={40} height={40} />
     </Link>
     <Link href="https://github.com/Ondrej215" target="_blank">

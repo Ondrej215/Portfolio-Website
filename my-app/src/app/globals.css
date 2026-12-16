@@ -7,7 +7,7 @@
   npx kill-port 3000
   npm run build - npm run start
   
-  git add .
+  git add .npm list tailwindcss
   git commit -m "comment"
   git push origin main
   */
