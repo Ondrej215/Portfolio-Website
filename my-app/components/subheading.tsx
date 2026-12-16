@@ -1,15 +1,15 @@
-import React, { ReactNode } from "react";
+import React from "react";
 import styles from './shared.module.css';
 
 type SubheadingProps = {
-  children: ReactNode;  // Text to be displayed as the heading
+  text: string;  // Text to be displayed as the heading
 };
 
-export function Subheading({ children }: SubheadingProps) {
+export function Subheading({ text}: SubheadingProps) {
 
   return (
     <h1 className={styles.subheading}>
-      {children}
+      {text}
     </h1>
   );
 }

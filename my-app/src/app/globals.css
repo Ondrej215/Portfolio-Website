@@ -22,3 +22,150 @@ body {
   background-color: var(--background);
   font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
 }
+
+/* Introduction section */
+
+.hero {
+    margin: 20px 3vw 35px;
+    padding: 45px 3vw;
+    background: linear-gradient(
+        120deg,
+        #1b2026 0%,
+        #191c20 60%,
+        #1d2025 100%
+    );
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    border-radius: 18px;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Subtle decorative accent */
+.hero::before {
+    content: "";
+    position: absolute;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(
+        circle,
+        rgba(121, 131, 225, 0.09),
+        transparent 80%
+    );
+    top: -250px;
+    right: 150px;
+    pointer-events: none;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 850px;
+}
+
+.hero-label {
+    color: #a5b4fc;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    margin-bottom: 12px;
+}
+
+.hero .heading {
+    margin-left: 0;
+    margin-top: 0;
+}
+
+.hero .subheading {
+    margin-left: 0;
+    margin-top: 12px;
+    color: #a5b4fc;
+}
+
+.hero-description {
+    color: #c3c7ce;
+    font-size: 1.05rem;
+    line-height: 1.8;
+    max-width: 700px;
+    margin-top: 15px;
+}
+
+/* Buttons */
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 28px;
+}
+
+.button-primary,
+.button-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    padding: 11px 19px;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.button-primary {
+    background-color: #a5b4fc;
+    color: #151820;
+}
+
+.button-primary:hover {
+    background-color: #c7d2fe;
+    transform: translateY(-2px);
+}
+
+.button-secondary {
+    color: #e5e7eb;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    background-color: rgba(255, 255, 255, 0.03);
+}
+
+.button-secondary:hover {
+    background-color: rgba(255, 255, 255, 0.09);
+    border-color: rgba(255, 255, 255, 0.3);
+}
+
+/* Projects section */
+
+.projects-section {
+    padding: 10px 0 40px;
+}
+
+.projects-intro {
+    margin-left: 5vw;
+    margin-top: -10px;
+    margin-bottom: 20px;
+    color: #a1a1aa;
+    font-size: 1rem;
+}
+
+/* Mobile adjustments */
+
+@media (max-width: 600px) {
+    .hero {
+        margin: 12px 3vw 25px;
+        padding: 30px 22px;
+    }
+
+    .hero-description {
+        font-size: 0.95rem;
+    }
+
+    .hero-buttons {
+        gap: 9px;
+    }
+
+    .button-primary,
+    .button-secondary {
+        padding: 10px 13px;
+        font-size: 0.85rem;
+    }
+}
