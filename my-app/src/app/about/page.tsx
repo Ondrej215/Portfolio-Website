@@ -56,9 +56,9 @@ export default function About() {
                     </p>
 
                     <div className={styles.tags}>
-                        <span>Next.js</span>
+                        <span>Next.js / React</span>
                         <span>TypeScript</span>
-                        <span>React</span>
+                        <span>Git / GitHub</span>
                         <span>Supabase</span>
                         <span>PostgreSQL</span>
                     </div>
