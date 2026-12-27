@@ -51,7 +51,7 @@ export default function Home() {
         <Heading text="Selected Projects"></Heading>
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 px-6 md:px-12">
         <ProjectCard title="French Conjugation Coach" desc="An interactive French learning platform designed to help students practise verb conjugations and track their progress." imagePath="/assets/FCCimage.png" webLink="/french-conjugation-coach" year="2026" />
-        <ProjectCard title="Chess Go" desc="A football management game where you refine tactics, train and sign players, manage finances, and make key decisions to drive your team’s success." imagePath="/assets/CGimage.png" webLink="/chess-go" year="2025" />
+        <ProjectCard title="Chess Go" desc="A chess application that combines a chess engine that I developed with various personally-crafted heuristics, a player vs player mode and chess puzzles." imagePath="/assets/CGimage.png" webLink="/chess-go" year="2025" />
         <ProjectCard title="My Football Profile" desc="A Python app with online database integration, enabling users to create accounts, log match and stadium visits, and view real-time football scores through an API." imagePath="/assets/MFPimage.png" webLink="/my-football-profile" year="2024" />
         <ProjectCard title="Strategy F.C." desc="A football management game where you refine tactics, train and sign players, manage finances, and make key decisions to drive your team’s success." imagePath="/assets/SFCimage.png" webLink="/strategy-fc" year="2023" />
       </div>

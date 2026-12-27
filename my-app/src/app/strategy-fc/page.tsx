@@ -35,7 +35,7 @@ export default function StrategyFC() {
                 <p className="paragraph">The match engine simulates football games by combining calculated team attributes aswell as the tactics of both teams, with elements of randomness to determine match outcomes. It processes the game minute by minute, including statistics such as possession and shots, factoring in team quality, player performance, and tactical setups to decide when goals or key events occur. This results in a dynamic simulation where the final score reflects both the strengths of the teams and the unpredictable nature of football, all while running concurrently with other game elements for a cohesive experience while giving the user control through tactical changes throughout the match aswell as substitutions for players.</p>
                 <Image src="/assets/SFCimage4.png" alt="Squad Page Image" width={550} height={450} className="image"></Image>
             <br></br>
-            <Subheading text="Github Repository"/>
+            <Subheading text="GitHub Repository"/>
             <Link className="link" href="https://github.com/Ondrej215/Strategy-F.C." target="_blank" rel="noopener noreferrer">Link Here</Link>
         
             <br></br>

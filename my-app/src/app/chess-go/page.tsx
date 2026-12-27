@@ -18,9 +18,9 @@ export default function ChessGo() {
             <Image src="/assets/CGimage3.png" alt="gamemode selection screen" width={550} height={450} className="image"></Image>
             <br></br>
             <Subheading text="Technologies Used"></Subheading>
-            <p className="paragraph">Most gamemodes made use of the python library python-chess which handled checking and generating legal moves for me, so I could focus on designing the engine and gamemodes. My linear-regression derived piece square values came from the source below, with my adjustments made on top of these.</p>
+            <p className="paragraph">Most gamemodes made use of the Python library python-chess which handled checking and generating legal moves for me, so I could focus on designing the engine and gamemodes. My linear-regression derived piece square values came from the source below, with my adjustments made on top of these.</p>
             <Link className="link" href="https://www.talkchess.com/forum3/viewtopic.php?f=2&t=68311&start=19" target="_blank" rel="noopener noreferrer">Source</Link>
-            <p className="paragraph">For the interface I used the python GUI library tkinter for its flexibility and as it allowed me to create a responsive layout that works well on both mobile and PC.</p>
+            <p className="paragraph">For the interface I used the Python GUI library tkinter for its flexibility and as it allowed me to create a responsive layout that works well on both mobile and PC.</p>
             <br></br>
             <Subheading text="Goals and Purpose"></Subheading>
             <p className="paragraph">
@@ -46,7 +46,7 @@ export default function ChessGo() {
             </p>
             <Image src="/assets/CGimage4.png" alt="player vs AI gamemode" width={550} height={450} className="image"></Image>
             <p className="paragraph">
-                There was also a big focus on ensuring the app is accessible to anyone of any chess level. I therefore introduced various difficulties for the chess engine rather than only letting the user play the engine at full strength. I achieved this by introducing some noise to the engine's evaluation. The lower the difficult, the more random noise that was added to the engine's evaluation, making it more likely to find a less good move.
+                There was also a big focus on ensuring the app is accessible to anyone of any chess level. I therefore introduced various difficulties for the chess engine rather than only letting the user play the engine at full strength. I achieved this by introducing some noise to the engine's evaluation. The lower the difficulty, the more random noise that was added to the engine's evaluation, making it more likely to find a less good move.
             </p>
             <p className="paragraph">
                 I also made the app more accessible by introducing a player vs player game mode. This mode lets two people play a game against each other without the engine choosing moves for either side.
@@ -56,7 +56,7 @@ export default function ChessGo() {
             </p>
             <Image src="/assets/CGimage2.png" alt="puzzle gamemode" width={550} height={450} className="image"></Image>
             <br></br>
-            <Subheading text="Github Repository"></Subheading>
+            <Subheading text="GitHub Repository"></Subheading>
             <Link className="link" href="https://github.com/Ondrej215/Chess-Go" target="_blank" rel="noopener noreferrer">Link Here</Link>
             <br></br>
             <Subheading text="Conclusion"></Subheading>

@@ -25,7 +25,7 @@ export default function FrenchConjugationCoach() {
             <Subheading text="Technologies Used"></Subheading>
                 <ul className="list">
                     <li>• Next.js and React: Used to create a modern, engaging user interface. It provides visual feedback such as feedback on students' answers as they work through verbs, and allows users to navigate through the various pages: the home page, verb practise page, classes page, settings and help page. It also provides a layout that adapts to both mobile and computer screens</li>
-                    <li>• Typescript and Javascript: Used to calculate feedback data for students and teachers to see how well different verbs and tenses are beign conjugated, as well as manage the leaderboards and generate verb conjugation questions.</li>
+                    <li>• Typescript and Javascript: Used to calculate feedback data for students and teachers to see how well different verbs and tenses are being conjugated, as well as manage the leaderboards and generate verb conjugation questions.</li>
                     <li>• Supabase: Used for managing the 3NF database, user authentication and creating live leaderboards.</li>
                 </ul>
                 <Image src="/assets/FCCimage2.png" alt="the signup page" width={550} height={450} className="image"></Image>
@@ -60,7 +60,7 @@ export default function FrenchConjugationCoach() {
                     Behind the practice system, conjugations are generated using shared grammatical patterns, with individual exceptions accounted for where necessary. This allows the application to support a wide range of French verbs without needing to store every conjugated form separately.
                 </p>
             <br></br>
-            <Subheading text="Github Repository and Website Link"></Subheading>
+            <Subheading text="GitHub Repository and Website Link"></Subheading>
                 <p className="paragraph">
                     The GitHub repository can be found via the link below
                 </p>
