@@ -178,11 +178,18 @@
     }
 
     .cardHeader {
-        flex-direction: column;
-        gap: 8px;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 12px;
     }
 
     .tags {
         grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .date {
+        flex-shrink: 0;
+        text-align: right;
     }
 }
