@@ -37,7 +37,7 @@ export default function MyFootballProfile() {
                 <p className="paragraph">The system for logging stadium visits uses a userStadiumVisits table, where users can record stadium details and visit dates through the app. Once logged in, they can access their visit history at any time.</p>
                 <Image src="/assets/MFPimage4.png" alt="User Stadium Visits Page" width={243} height={450} className="image"></Image>
             <br></br>
-            <Subheading text="Github Repository"/>
+            <Subheading text="GitHub Repository"/>
                 <Link className="link" href="https://github.com/Ondrej215/My-Football-Profile" target="_blank" rel="noopener noreferrer">Link Here</Link>
             <br></br>
             <Subheading text="Conclusion"/>
